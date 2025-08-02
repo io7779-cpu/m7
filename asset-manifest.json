@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/m7/static/css/main.5f44407c.css",
+    "main.js": "/m7/static/js/main.b0906b26.js",
+    "static/js/488.40f26449.chunk.js": "/m7/static/js/488.40f26449.chunk.js",
+    "static/media/alfont_com_Madani-Arabic-Semi-Bold.ttf": "/m7/static/media/alfont_com_Madani-Arabic-Semi-Bold.2fa121d1ab7b3156c65f.ttf",
+    "index.html": "/m7/index.html",
+    "main.5f44407c.css.map": "/m7/static/css/main.5f44407c.css.map",
+    "main.b0906b26.js.map": "/m7/static/js/main.b0906b26.js.map",
+    "488.40f26449.chunk.js.map": "/m7/static/js/488.40f26449.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5f44407c.css",
+    "static/js/main.b0906b26.js"
+  ]
+}
